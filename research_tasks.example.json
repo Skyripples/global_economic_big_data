@@ -1,0 +1,40 @@
+{
+  "align": "outer",
+  "catalog_requests": [
+    {
+      "provider": "fred",
+      "search_text": "consumer price index",
+      "limit_pages": 1,
+      "limit_per_page": 25
+    }
+  ],
+  "tasks": [
+    {
+      "label": "fred_us_cpi",
+      "provider": "fred",
+      "series_id": "CPIAUCSL",
+      "observation_start": "2020-01-01"
+    },
+    {
+      "label": "worldbank_us_gdp_current_usd",
+      "provider": "worldbank",
+      "series_id": "NY.GDP.MKTP.CD",
+      "country": "USA",
+      "mrv": 10
+    },
+    {
+      "label": "oecd_us_gdp_usd",
+      "provider": "oecd",
+      "dataset_id": "OECD.SDD.NAD,DSD_NAAG@DF_NAAG_I",
+      "key": "A.USA.B1GQ.USD_EXC.NAAG_I",
+      "start_period": "2020"
+    },
+    {
+      "label": "imf_us_cpi_index",
+      "provider": "imf",
+      "dataset_id": "IFS",
+      "key": "A.US.PCPI_IX",
+      "start_period": "2015"
+    }
+  ]
+}

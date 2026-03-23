@@ -1,0 +1,65 @@
+[
+  {
+    "provider": "fred",
+    "series_id": "FEDFUNDS",
+    "category": "rate"
+  },
+  {
+    "provider": "fred",
+    "series_id": "DFF",
+    "category": "rate"
+  },
+  {
+    "provider": "fred",
+    "series_id": "DGS10",
+    "category": "rate"
+  },
+  {
+    "provider": "fred",
+    "series_id": "CPIAUCSL",
+    "category": "macro",
+    "subcategory": "inflation"
+  },
+  {
+    "provider": "fred",
+    "series_id": "PCEPI",
+    "category": "macro",
+    "subcategory": "inflation"
+  },
+  {
+    "provider": "fred",
+    "series_id": "M2SL",
+    "category": "macro",
+    "subcategory": "liquidity"
+  },
+  {
+    "provider": "fred",
+    "series_id": "WALCL",
+    "category": "macro",
+    "subcategory": "liquidity"
+  },
+  {
+    "provider": "fred",
+    "series_id": "UNRATE",
+    "category": "macro",
+    "subcategory": "labor"
+  },
+  {
+    "provider": "fred",
+    "series_id": "PAYEMS",
+    "category": "macro",
+    "subcategory": "labor"
+  },
+  {
+    "provider": "fred",
+    "series_id": "GDPC1",
+    "category": "macro",
+    "subcategory": "growth"
+  },
+  {
+    "provider": "fred",
+    "series_id": "INDPRO",
+    "category": "macro",
+    "subcategory": "growth"
+  }
+]
